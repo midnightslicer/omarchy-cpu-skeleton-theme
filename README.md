@@ -10,3 +10,8 @@ An Omarchy theme built around a Lumafield CT Scan of a delidded Intel 13900k fro
 
 Press `Super` + `Space` then go to `install` -> `style` -> `theme` and paste this repo's url: `https://github.com/midnightslicer/omarchy-cpu-skeleton-theme.git`
 
+Or from a terminal:
+
+```bash
+omarchy theme install https://github.com/midnightslicer/omarchy-cpu-skeleton-theme.git
+```
